@@ -1064,6 +1064,7 @@ payload:
   - DOMAIN-SUFFIX,aiaa.org
   - DOMAIN-SUFFIX,aiasahi.jp
   - DOMAIN-SUFFIX,ai-bank.ru
+  - DOMAIN-SUFFIX,aicu.cc
   - DOMAIN-SUFFIX,aidc.com.tw
   - DOMAIN-SUFFIX,ai.dev
   - DOMAIN-SUFFIX,aihub.top
@@ -6248,6 +6249,7 @@ payload:
   - DOMAIN-SUFFIX,dandanplay.net
   - DOMAIN-SUFFIX,dandanzan.cc
   - DOMAIN-SUFFIX,danke4china.net
+  - DOMAIN-SUFFIX,danmakus.com
   - DOMAIN-SUFFIX,danmarkbeatsbydrdre.com
   - DOMAIN-SUFFIX,danskpornofilm.com
   - DOMAIN-SUFFIX,dansmovies.com
@@ -8715,6 +8717,7 @@ payload:
   - DOMAIN-SUFFIX,fc-buddyfight.com
   - DOMAIN-SUFFIX,fcebook.com
   - DOMAIN-SUFFIX,fcebookk.com
+  - DOMAIN-SUFFIX,fce.gg
   - DOMAIN-SUFFIX,fcfacebook.com
   - DOMAIN-SUFFIX,fcww0.com
   - DOMAIN-SUFFIX,fcw.xxx
@@ -21214,6 +21217,7 @@ payload:
   - DOMAIN-SUFFIX,soyjak.party
   - DOMAIN-SUFFIX,soyjak.st
   - DOMAIN-SUFFIX,spacebattles.com
+  - DOMAIN-SUFFIX,spacedesk.net
   - DOMAIN-SUFFIX,spaceexplored.com
   - DOMAIN-SUFFIX,spaceforce.mil
   - DOMAIN-SUFFIX,spacely.com.au
