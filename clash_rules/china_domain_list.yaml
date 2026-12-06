@@ -130,7 +130,6 @@ payload:
   - DOMAIN-SUFFIX,010p.cc
   - DOMAIN-SUFFIX,010shangpu.com
   - DOMAIN-SUFFIX,010xiongdi.com
-  - DOMAIN-SUFFIX,010.xn--5tzm5g
   - DOMAIN-SUFFIX,010zaixian.com
   - DOMAIN-SUFFIX,011.com
   - DOMAIN-SUFFIX,011.xin
@@ -199,7 +198,6 @@ payload:
   - DOMAIN-SUFFIX,020job.com
   - DOMAIN-SUFFIX,020.net
   - DOMAIN-SUFFIX,020trvl.com
-  - DOMAIN-SUFFIX,020.xn--5tzm5g
   - DOMAIN-SUFFIX,020xue.com
   - DOMAIN-SUFFIX,020ym.com
   - DOMAIN-SUFFIX,020zp.net
@@ -230,7 +228,6 @@ payload:
   - DOMAIN-SUFFIX,021tk.com
   - DOMAIN-SUFFIX,021van.com
   - DOMAIN-SUFFIX,021wfz.com
-  - DOMAIN-SUFFIX,021.xn--5tzm5g
   - DOMAIN-SUFFIX,021yongzhuo.com
   - DOMAIN-SUFFIX,021zhuang.com
   - DOMAIN-SUFFIX,021zsb.com
@@ -282,7 +279,6 @@ payload:
   - DOMAIN-SUFFIX,025tongfeng.com
   - DOMAIN-SUFFIX,025tuanjian.com
   - DOMAIN-SUFFIX,025xl.com
-  - DOMAIN-SUFFIX,025.xn--5tzm5g
   - DOMAIN-SUFFIX,025zp.com
   - DOMAIN-SUFFIX,026hao.com
   - DOMAIN-SUFFIX,026idc.com
@@ -54851,6 +54847,7 @@ payload:
   - DOMAIN-SUFFIX,jszsgroup.cc
   - DOMAIN-SUFFIX,jszs-group.com
   - DOMAIN-SUFFIX,jszwpx.com
+  - DOMAIN-SUFFIX,jszxpm.com
   - DOMAIN-SUFFIX,jszxsw.com
   - DOMAIN-SUFFIX,jszygp.com
   - DOMAIN-SUFFIX,jszygs.com
@@ -66347,6 +66344,7 @@ payload:
   - DOMAIN-SUFFIX,nagain.com
   - DOMAIN-SUFFIX,nagcloudcs.com
   - DOMAIN-SUFFIX,nagezan.net
+  - DOMAIN-SUFFIX,nagi.fun
   - DOMAIN-SUFFIX,nahuayuan.com
   - DOMAIN-SUFFIX,nahuiyi.com
   - DOMAIN-SUFFIX,nahuo8.com
@@ -78095,6 +78093,7 @@ payload:
   - DOMAIN-SUFFIX,sdtlpm.com
   - DOMAIN-SUFFIX,sdtlyyjt.com
   - DOMAIN-SUFFIX,sdtryyjt.com
+  - DOMAIN-SUFFIX,sdtsdt.net
   - DOMAIN-SUFFIX,sdtwxx.com
   - DOMAIN-SUFFIX,sdtxmq.com
   - DOMAIN-SUFFIX,sdtylq.net
@@ -81349,6 +81348,7 @@ payload:
   - DOMAIN-SUFFIX,sinyuan.com
   - DOMAIN-SUFFIX,sinzk.com
   - DOMAIN-SUFFIX,siobp.com
+  - DOMAIN-SUFFIX,sioeye.com
   - DOMAIN-SUFFIX,siomxity.com
   - DOMAIN-SUFFIX,siomxity.net
   - DOMAIN-SUFFIX,sipai.com
@@ -96747,6 +96747,7 @@ payload:
   - DOMAIN-SUFFIX,xh0523.com
   - DOMAIN-SUFFIX,xh1958.com
   - DOMAIN-SUFFIX,xh39.com
+  - DOMAIN-SUFFIX,xhair.pro
   - DOMAIN-SUFFIX,xhaiwai.com
   - DOMAIN-SUFFIX,xhante.com
   - DOMAIN-SUFFIX,xh-arch.com
@@ -109943,6 +109944,7 @@ payload:
   - DOMAIN-SUFFIX,zzkjgy.com
   - DOMAIN-SUFFIX,zzkk.cc
   - DOMAIN-SUFFIX,zzksjx.com
+  - DOMAIN-SUFFIX,zzlcjj.xyz
   - DOMAIN-SUFFIX,zzlgxy.net
   - DOMAIN-SUFFIX,zzlinggong.com
   - DOMAIN-SUFFIX,zzliot.com
