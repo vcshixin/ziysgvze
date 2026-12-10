@@ -17093,7 +17093,6 @@ payload:
   - DOMAIN-SUFFIX,ntp.tohoku.ac.jp
   - DOMAIN-SUFFIX,ntp.t.ring.gr.jp
   - DOMAIN-SUFFIX,ntp.tut.ac.jp
-  - DOMAIN-SUFFIX,ntp.ufe.cz
   - DOMAIN-SUFFIX,ntten-mg.buzz
   - DOMAIN-SUFFIX,nu36.vip
   - DOMAIN-SUFFIX,nu-bay.com
@@ -19296,6 +19295,8 @@ payload:
   - DOMAIN-SUFFIX,qwant.de
   - DOMAIN-SUFFIX,qwant.fr
   - DOMAIN-SUFFIX,qwant.it
+  - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,qysg7.buzz
   - DOMAIN-SUFFIX,qysg8.buzz
   - DOMAIN-SUFFIX,qysg.cc
@@ -22509,7 +22510,6 @@ payload:
   - DOMAIN-SUFFIX,time.gov
   - DOMAIN-SUFFIX,timelinestoryteller.com
   - DOMAIN-SUFFIX,time-messenger.ru
-  - DOMAIN-SUFFIX,time.nrc.ca
   - DOMAIN-SUFFIX,timerbank.ru
   - DOMAIN-SUFFIX,timesmembership.com
   - DOMAIN-SUFFIX,timesnownews.com
