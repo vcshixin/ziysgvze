@@ -1319,6 +1319,7 @@ payload:
   - DOMAIN-SUFFIX,alexa.com
   - DOMAIN-SUFFIX,alexanderstreet.com
   - DOMAIN-SUFFIX,alfabank.ru
+  - DOMAIN-SUFFIX,alfabank.sale
   - DOMAIN-SUFFIX,alfabank.st
   - DOMAIN-SUFFIX,alfadirect.ru
   - DOMAIN-SUFFIX,alfa.me
@@ -21987,6 +21988,7 @@ payload:
   - DOMAIN-SUFFIX,tbib.org
   - DOMAIN-SUFFIX,tb.pro
   - DOMAIN-SUFFIX,tbr.tangbr.net
+  - DOMAIN-SUFFIX,tb.ru
   - DOMAIN-SUFFIX,tbsec.org
   - DOMAIN-SUFFIX,tbsn.org
   - DOMAIN-SUFFIX,tbssqh.org
@@ -22867,6 +22869,7 @@ payload:
   - DOMAIN-SUFFIX,tsquare.tv
   - DOMAIN-SUFFIX,tssp.best
   - DOMAIN-SUFFIX,t-static.ru
+  - DOMAIN-SUFFIX,t-static-wv.ru
   - DOMAIN-SUFFIX,t-stekovka.ru
   - DOMAIN-SUFFIX,tsthai.com
   - DOMAIN-SUFFIX,tsukubabank.co.jp
