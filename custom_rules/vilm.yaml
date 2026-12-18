@@ -18,3 +18,5 @@ payload:
   - DOMAIN-SUFFIX,msftconnecttest.com # Windows网络连通性探测(NCSI)，避免系统误判无Internet连接
   - DOMAIN-SUFFIX,msftncsi.com # Windows网络连通性探测(NCSI)，防止微软商店报0x800704cf
   - DOMAIN-SUFFIX,131479.xyz   #AI API 中转（api.131479.xyz）
+  - DOMAIN-SUFFIX,hf-mirror.com # HF-Mirror 国内镜像站
+  - DOMAIN-SUFFIX,sufy.com      # HF-Mirror / 七牛加速 CDN
