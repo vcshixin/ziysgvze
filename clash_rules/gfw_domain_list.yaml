@@ -4368,6 +4368,7 @@ payload:
   - DOMAIN-SUFFIX,bolehvpn.net
   - DOMAIN-SUFFIX,bollywoodlife.com
   - DOMAIN-SUFFIX,boltdns.net
+  - DOMAIN-SUFFIX,bolt.new
   - DOMAIN-SUFFIX,bondagecomixxx.net
   - DOMAIN-SUFFIX,bondagesex-xxx.com
   - DOMAIN-SUFFIX,bondagesm.xyz
@@ -10567,6 +10568,8 @@ payload:
   - DOMAIN-SUFFIX,gopivotal.com
   - DOMAIN-SUFFIX,gopivotal.net
   - DOMAIN-SUFFIX,goporngate.com
+  - DOMAIN-SUFFIX,goq.co.jp
+  - DOMAIN-SUFFIX,goqsystem.com
   - DOMAIN-SUFFIX,goragay.com
   - DOMAIN-SUFFIX,gordonmoore.com
   - DOMAIN-SUFFIX,goreforum.com
@@ -14361,6 +14364,9 @@ payload:
   - DOMAIN-SUFFIX,lostbetsgames.com
   - DOMAIN-SUFFIX,lotcrap.com
   - DOMAIN-SUFFIX,louisvuitton.com
+  - DOMAIN-SUFFIX,lovable.app
+  - DOMAIN-SUFFIX,lovable.dev
+  - DOMAIN-SUFFIX,lovableproject.com
   - DOMAIN-SUFFIX,lovart.ai
   - DOMAIN-SUFFIX,love4porn.com
   - DOMAIN-SUFFIX,love6.tv
@@ -20607,6 +20613,7 @@ payload:
   - DOMAIN-SUFFIX,sgspt.buzz
   - DOMAIN-SUFFIX,sh83.xyz
   - DOMAIN-SUFFIX,shadbase.com
+  - DOMAIN-SUFFIX,shadcn.com
   - DOMAIN-SUFFIX,shadeyouvpn.com
   - DOMAIN-SUFFIX,shadowcomplex.com
   - DOMAIN-SUFFIX,shadowlaunch.com
@@ -23016,6 +23023,7 @@ payload:
   - DOMAIN-SUFFIX,turbogvideos.com
   - DOMAIN-SUFFIX,turbohide.com
   - DOMAIN-SUFFIX,turbopages.org
+  - DOMAIN-SUFFIX,turborepo.dev
   - DOMAIN-SUFFIX,turborepo.org
   - DOMAIN-SUFFIX,turbotax.com
   - DOMAIN-SUFFIX,turkeyblocks.org
@@ -23478,6 +23486,9 @@ payload:
   - DOMAIN-SUFFIX,uyghurtribunal.com
   - DOMAIN-SUFFIX,uygur.fc2web.com
   - DOMAIN-SUFFIX,uymaarip.com
+  - DOMAIN-SUFFIX,v0.app
+  - DOMAIN-SUFFIX,v0.com
+  - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,v2ex.co
   - DOMAIN-SUFFIX,v2ex.com
   - DOMAIN-SUFFIX,v2fly.org
@@ -23657,10 +23668,12 @@ payload:
   - DOMAIN-SUFFIX,vercel.dev
   - DOMAIN-SUFFIX,vercel-dns.com
   - DOMAIN-SUFFIX,vercel.events
+  - DOMAIN-SUFFIX,vercel-insights.com
   - DOMAIN-SUFFIX,vercel.live
   - DOMAIN-SUFFIX,vercel.pub
   - DOMAIN-SUFFIX,vercel.sh
   - DOMAIN-SUFFIX,vercel-status.com
+  - DOMAIN-SUFFIX,vercel-storage.com
   - DOMAIN-SUFFIX,vercel.store
   - DOMAIN-SUFFIX,vercomicsporno.xxx
   - DOMAIN-SUFFIX,verhentai.tv
