@@ -3621,6 +3621,7 @@ payload:
   - DOMAIN-SUFFIX,binancecnt.com
   - DOMAIN-SUFFIX,binance.co
   - DOMAIN-SUFFIX,binance.com
+  - DOMAIN-SUFFIX,binancefuture.com
   - DOMAIN-SUFFIX,binance.info
   - DOMAIN-SUFFIX,binance.me
   - DOMAIN-SUFFIX,binance.net
@@ -6591,6 +6592,7 @@ payload:
   - DOMAIN-SUFFIX,dell.vg
   - DOMAIN-SUFFIX,dell.vn
   - DOMAIN-SUFFIX,deltacredit.ru
+  - DOMAIN-SUFFIX,delta-dubbing.online
   - DOMAIN-SUFFIX,deluxe.com.hk
   - DOMAIN-SUFFIX,delvenetworks.com
   - DOMAIN-SUFFIX,demandware.com
@@ -19628,6 +19630,7 @@ payload:
   - DOMAIN-SUFFIX,redditspace.com
   - DOMAIN-SUFFIX,redditstatic.com
   - DOMAIN-SUFFIX,redditstatus.com
+  - DOMAIN-SUFFIX,reddituploads.com
   - DOMAIN-SUFFIX,redfaptube.com
   - DOMAIN-SUFFIX,redgifs.com
   - DOMAIN-SUFFIX,redhat.com
@@ -23691,6 +23694,7 @@ payload:
   - DOMAIN-SUFFIX,veporn.com
   - DOMAIN-SUFFIX,vepornhd.club
   - DOMAIN-SUFFIX,veporno.net
+  - DOMAIN-SUFFIX,vercel-analytics.com
   - DOMAIN-SUFFIX,vercel.app
   - DOMAIN-SUFFIX,vercel.blog
   - DOMAIN-SUFFIX,vercel.com
@@ -23698,6 +23702,7 @@ payload:
   - DOMAIN-SUFFIX,vercel-dns.com
   - DOMAIN-SUFFIX,vercel.events
   - DOMAIN-SUFFIX,vercel-insights.com
+  - DOMAIN-SUFFIX,vercel.link
   - DOMAIN-SUFFIX,vercel.live
   - DOMAIN-SUFFIX,vercel.pub
   - DOMAIN-SUFFIX,vercel.sh
