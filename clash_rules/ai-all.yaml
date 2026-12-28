@@ -128,6 +128,7 @@ payload:
   - DOMAIN,speech.microsoft.com
   - DOMAIN,static-oiioii-sg.hogiai.cn
   - DOMAIN,static.aiquickdraw.com
+  - DOMAIN,stitch.googleapis.com
   - DOMAIN,storage.googleapis.com
   - DOMAIN,sydney.bing.com
   - DOMAIN,tempfile.aiquickdraw.com
@@ -438,6 +439,7 @@ payload:
   - DOMAIN-SUFFIX,stableaudio.com
   - DOMAIN-SUFFIX,starling.zijieapi.com
   - DOMAIN-SUFFIX,statsigapi.net
+  - DOMAIN-SUFFIX,stitch.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,suno.ai
   - DOMAIN-SUFFIX,suno.com
