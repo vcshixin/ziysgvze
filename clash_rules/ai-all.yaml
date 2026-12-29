@@ -17,6 +17,7 @@ payload:
   - DOMAIN,anthropic-com.ghost.io
   - DOMAIN,anthropic.auth0.com
   - DOMAIN,anthropic.com.cdn.cloudflare.net
+  - DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
   - DOMAIN,antigravity-pa.googleapis.com
   - DOMAIN,antigravity.googleapis.com
   - DOMAIN,antigravity.static.usercontent.goog
@@ -82,10 +83,12 @@ payload:
   - DOMAIN,images.workoscdn.com
   - DOMAIN,img-1336283408.cos.accelerate.myqcloud.com
   - DOMAIN,integrate.api.nvidia.com
+  - DOMAIN,jetski-webchannel.googleapis.com
   - DOMAIN,js.stripe.com
   - DOMAIN,kieai.redpandaai.co
   - DOMAIN,labs.google
   - DOMAIN,labstailwind.pa.googleapis.com
+  - DOMAIN,lh3.googleusercontent.com
   - DOMAIN,llama.developer.meta.com
   - DOMAIN,location.microsoft.com
   - DOMAIN,northamerica-northeast1-texttospeech.googleapis.com
@@ -284,6 +287,7 @@ payload:
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
   - DOMAIN-SUFFIX,genspark.ai
   - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN-SUFFIX,google.ai
   - DOMAIN-SUFFIX,grammarly.com
   - DOMAIN-SUFFIX,grazie.ai
   - DOMAIN-SUFFIX,grazie.aws.intellij.net
@@ -506,6 +510,8 @@ payload:
   - PROCESS-NAME,Cursor.exe
   - PROCESS-NAME,Windsurf
   - PROCESS-NAME,Windsurf.exe
+  - PROCESS-NAME,agy
+  - PROCESS-NAME,agy.exe
   - PROCESS-NAME,antigravity
   - PROCESS-NAME,augment
   - PROCESS-NAME,chatgpt
